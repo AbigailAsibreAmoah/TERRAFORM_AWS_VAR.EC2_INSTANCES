@@ -1,4 +1,4 @@
-# AWS Infrastructure with Terraform
+# AWS Variable EC2 Deployment with Terraform
 
 ## Project Overview
 
